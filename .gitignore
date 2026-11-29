@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Build output
+release/
+
+# Android project (not part of this release)
+android/
+capacitor.config.json
